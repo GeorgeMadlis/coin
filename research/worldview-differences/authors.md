@@ -1,8 +1,11 @@
 # Sources and Works - Worldview Differences
 
 Source register grouped by role. Original links are preserved exactly as they appear in the
-source PDF. "Checked" records what was actually done on 14 December 2026. Reachability is
-recorded separately from content checks. Check levels are defined in [README.md](README.md).
+source PDF. "Checked" records what was actually done on 14 December 2026 when the record was
+first compiled. "Follow-up check" records later checks, prompted by the publication review of
+14 December 2026, with the date they were made. Original entries are kept unchanged beside them.
+Reachability is recorded separately from content checks. Check levels are defined in
+[README.md](README.md).
 
 ---
 
@@ -33,6 +36,20 @@ guest Rain Epler (Riigikogu member, EKRE). Duration 50:45.
 - [29:56](https://www.youtube.com/watch?v=iY_IN3vfzhQ&t=1796s) the *süvariik* and who answers to whom. Captions consistent.
 - [40:51](https://www.youtube.com/watch?v=iY_IN3vfzhQ&t=2451s) culture, language and statehood. Captions consistent.
 - *Checked:* metadata; caption check at all six timestamps. Episode number not verified.
+- *Follow-up check (14 December 2026):* the Uued Uudised programme page
+  [*"Si Vis Pacem..." | Rain Epler: "Me ei tea, kes riiki juhib..."*](https://uueduudised.ee/si-vis-pacem-rain-epler-me-ei-tea-kes-riiki-juhib-kas-koalitsioon-ametnike-suvariiki-voi-vastupidi/)
+  (dated 4 June 2026) names Erik Boltowski as host and Rain Epler as guest. Confirmed. The page
+  does not give an episode number. The publication review reports that a podcast listing
+  identifies the episode as number 144. That listing was **not** opened in this check, so the
+  episode number is still not independently verified.
+- *Follow-up check (14 December 2026), speaker attribution:* not done. No one has listened to
+  17:08 or 20:13. The public pages now describe the two remarks without naming who made each.
+- *Follow-up check (14 December 2026), payment scheme at 17:08:* the Environmental Board's
+  [environmental charges page](https://keskkonnaamet.ee/jarelevalve-keskkonnatasu/keskkonnatasu/keskkonnatasu)
+  describes a wind power fee paid by the operator of the wind power plant. For onshore parks the
+  fee goes only to the municipality where the turbine stands, which must pass 50% of its share to
+  owners of homes in the park's impact area. The municipality sets the rate between 0.7% and 1%.
+  This confirms that an operator-paid fee exists. It does not show that the remark refers to it.
 
 ### T2 · [Rain Epler minister Erkki Keldole: "Ära valeta!"](https://www.youtube.com/watch?v=FC52gxrnROk)
 Uued Uudised · 9 October 2026 · Excerpt from an ETV budget debate in Estonian. Duration 10:55.
@@ -42,6 +59,15 @@ Uued Uudised · 9 October 2026 · Excerpt from an ETV budget debate in Estonian.
   aired 7 October with Lauri Laats, Riina Sikkut, Aivar Kokk and Toomas Uibo (PDF account).
 - *Checked:* metadata and captions for the excerpt. ERR page reachable (HTTP 200). Its air date and
   participants load by script and were **not** verified.
+- *Follow-up check (14 December 2026):* the ERR archive page still loads its details by script and
+  could not be read directly. Two ERR news items were read instead:
+  [the preview](https://www.err.ee/1610159752/esimeses-stuudios-kell-21-40-suur-eelarvedebatt)
+  ("Esimeses stuudios" kell 21.40 suur eelarvedebatt) and
+  [the report](https://www.err.ee/1610160088/parlamendierakonnad-pidasid-tulise-debati-riigieelarve-teemal)
+  (Parlamendierakonnad pidasid tulise debati riigieelarve teemal). Both are dated 7 October 2026.
+  Both name six debaters: Erkki Keldo, Lauri Laats, Riina Sikkut, Rain Epler, Aivar Kokk and
+  Toomas Uibo. The hosts were Andres Kuusk and Liisu Lass. The air date of 7 October and the
+  participant list are now confirmed through ERR's own reports, not through the archive page.
 
 ### T3 · [Keskhommik 18.11.2026](https://www.youtube.com/watch?v=Mf39CfxfkYg)
 Keskhommik · 18 November 2026 · Centre Party discussion in Estonian. Duration 30:36. Channel name
@@ -62,6 +88,10 @@ The YouTube title is styled "OTSE POSTIMEHEST ⟩ Kõlvart: ...".
 - [37:54](https://www.youtube.com/watch?v=NCDYzcIDZ9o&t=2274s) and [39:10](https://www.youtube.com/watch?v=NCDYzcIDZ9o&t=2350s) the interviewer's motives questioned. Captions consistent.
 - *Checked:* metadata (upload 7 December 23:00 Pacific, which is 8 December in Estonia); captions.
   The 3 December broadcast date is the PDF's account and was not verified.
+- *Follow-up check (14 December 2026):* the publication review reports that the Postimees channel
+  lists 3 December 2026 as the original air date, with the YouTube upload on 8 December. An
+  attempt to confirm this returned only the video title, and the Postimees site search was not
+  tried. The 3 December date therefore remains **not independently verified** here.
 
 ## 3. Publications (Appendix B)
 
@@ -103,6 +133,12 @@ Social Psychology, 68*(3), 404–417.
 The linguistic intergroup bias. *Journal of Personality and Social Psychology, 57*(6), 981–993.
 [doi.org/10.1037/0022-3514.57.6.981](https://doi.org/10.1037/0022-3514.57.6.981)
 - *Checked:* metadata; abstract.
+- *Follow-up check (14 December 2026):* methods-section check. The full text was obtained from the
+  [VU Research Portal copy](https://research.vu.nl/ws/files/74115526/8922) (14-page PDF). In
+  Experiment 1, Method, on PDF page 4 (journal page 983), the authors describe the palio of
+  Ferrara as "a small city in northern Italy where the present series of studies was conducted".
+  Participants were members of two of Ferrara's eight *contrade*. The original DOI is retained.
+  Only the method passage was read, not the whole paper.
 
 **Collins, K. A., & Boyd, R. L. (2025).** Automating the detection of linguistic intergroup bias
 through computerized language analysis. *Journal of Language and Social Psychology, 44*(3–4),
@@ -136,6 +172,16 @@ Rogers, Fox, and Sloman's (2013) findings. *Psychological Science, 32*(4), 611�
 example. Its figures come from the earlier COIN record
 [evidence-first-consensus-later](../evidence-first-consensus-later/authors.md) and were not
 re-checked here.
+- *Follow-up check (14 December 2026):* Eurostat's news item
+  [*Forest growth in the EU outpaces harvesting*](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/edn-20260320-2)
+  (20 March 2026) reports that in 2023 only in Estonia did removals exceed the increment, at
+  11.6 million against 9.1 million cubic metres. The item does not define the forest area covered.
+  The Climate Ministry page
+  [*Forest management and bioenergy*](https://kliimaministeerium.ee/forest-management-and-bioenergy)
+  (last updated 15 July 2021) gives an average felling volume of 10.7 million m³ and an average
+  annual increment of 16.2 million m³ for 2011–2019. It does not say which forest area or which
+  measure of increment the figure uses. Both figures are confirmed as stated. See WD-36 for why
+  the 2011–2019 average cannot answer the 2023 question.
 
 **From Inquiry to Procedure.** Supplies the analogy between compressing a research record into a
 procedure and compressing a worldview into a short statement.
