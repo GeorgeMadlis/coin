@@ -5,7 +5,8 @@ attributable to differences in underlying knowledge, values and causal beliefs, 
 extent are they attributable to the abstraction levels and conceptual relationships through
 which these worldviews are communicated and reconstructed?
 
-**Status.** Draft. Human review pending.
+**Status.** Published. Human review pending. Revised on 14 December 2026 after a publication
+review. The unresolved issues below match the Limits sections of both full articles.
 
 ---
 
@@ -31,7 +32,10 @@ are. Any public claim of the form "X% of disagreement is miscommunication" would
    that partisans tend to overestimate differences in construal (WD-08). Marti and colleagues
    found that people overestimate how far others share their meanings of familiar words (WD-09).
    Both are about neighbouring questions. Neither tests abstraction-level mismatch in political
-   conversation, and neither uses Estonian samples.
+   conversation, and neither uses Estonian samples. The cited studies come from more than one
+   country: Robinson and Marti used US samples, while Maass and colleagues worked in Ferrara,
+   Italy (WD-12). The binding limit is that none directly tests the proposed mechanisms in
+   Estonian political conversations.
 5. **Understanding and position change come apart.** Fernbach and colleagues reported that
    explaining a policy lowered self-rated understanding and moderated positions (WD-10). Crawford
    and Ruscio's three preregistered replications reproduced the drop in understanding but not the
@@ -79,11 +83,21 @@ distinct and may reinforce each other. It would be weakened if:
 ## Evidence gaps
 
 - No recording had direct audio review. Fifteen timestamps were checked against automatic
-  captions, which matched the PDF's paraphrases but do not label speakers.
-- Six publications were read at abstract level only. Grice and Clark were checked at metadata
-  level.
-- The ERR full-debate page's air date and participant list were not verified.
-- The forestry figures were imported from an earlier record without re-checking.
+  captions, which matched the PDF's paraphrases but do not label speakers. The T1 wind farm
+  remarks at 17:08 and 20:13 are therefore described on the public pages without naming who made
+  each. The attribution check stays open until both passages are heard in context (WD-26).
+- Five publications were read at abstract level only. Maass and colleagues had a methods-section
+  check for the study setting, which is not the same as reading the whole paper. Marti and
+  colleagues had a full-text check. Grice and Clark were checked at metadata level.
+- The ERR archive page still cannot be read directly. ERR's preview and report of 7 October 2026
+  confirm the air date and the six debaters (WD-28).
+- The forestry figures were confirmed against Eurostat and the Climate Ministry on
+  14 December 2026. The 2011–2019 ministry average cannot answer whether 2023 removals exceeded
+  2023 growth (WD-36).
+- Not independently verified: the T1 episode number (144) and the T5 original air date
+  (3 December 2026). Both rest on the PDF and the publication review.
+- Self-report is one check on a reconstruction. Predicting the other person's choices in new cases
+  is a further, distinct check (WD-03).
 - Adjacent literature the reviewer may wish to consider, not added to the public pages:
   research on false polarisation and meta-perceptions, perspective-taking interventions and
   longitudinal work on media selection. None of it was checked for this record.
@@ -92,11 +106,12 @@ distinct and may reinforce each other. It would be weakened if:
 
 | Limit | English wording | Estonian wording |
 | --- | --- | --- |
-| No percentage | "The evidence cannot yet say what share of disagreement is due to communication." | "Olemasolevad tõendid ei võimalda veel öelda, kui suur osa erimeelsusest tuleneb suhtlusest." |
+| No percentage | "The evidence reviewed here cannot tell us what share of disagreement comes from misunderstanding." | "Siin käsitletud uuringute põhjal ei saa öelda, kui suur osa erimeelsustest tuleneb vääritimõistmisest." |
+| Study settings | "The cited studies do not directly test the proposed mechanisms in Estonian political conversations." | "Viidatud uuringutes ei ole neid oletatavaid mehhanisme Eesti poliitilistes vestlustes otseselt uuritud." |
 | Hypotheses | "testable proposals" | "kontrollitavad ettepanekud" |
 | 55% | "describes a fall in perceived disagreement, not its cause" | "kirjeldab tajutud erimeelsuse vähenemist, mitte selle põhjust" |
 | Recordings | "a small convenience sample" | "väike, kättesaadavuse põhjal valitud valim" |
-| T1 | "The speakers may well agree. The recording leaves open where each would draw the line." | "Kõnelejad võivad vabalt olla samal meelel. Salvestis jätab lahtiseks, kuhu kumbki piiri tõmbaks." |
+| T1 | "The speakers may well agree. The recording leaves open where each would draw the line." The two remarks are not attributed to named speakers. | "Kõnelejad võivad vabalt olla samal meelel. Salvestis jätab lahtiseks, kuhu kumbki piiri tõmbaks." Kumbagi märkust ei omistata kindlale kõnelejale. |
 | T2 | "excerpt" distinct from "full debate" | "katkend" eristatud "terviklikust debatist" |
 | Replication | Fernbach always paired with Crawford and Ruscio | samuti |
 | Three outcomes | reduce perceived disagreement, uncover differences, or improve understanding with positions unchanged | vähendada tajutud erimeelsust, tuua esile erinevusi või parandada mõistmist ilma, et seisukohad muutuksid |
